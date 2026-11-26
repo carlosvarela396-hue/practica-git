@@ -1,3 +1,5 @@
+
+
 \# EcoTrack - Sistema de Gestión Ambiental
 
 
@@ -8,9 +10,7 @@ Su objetivo es fomentar el reciclaje, reducir los residuos y promover prácticas
 
 
 
-Markddown 
-
-!\[EcoTrack](https://placehold.co/800x400/2e7d32/ffffff?text=EcoTrack+-+Sistema+Ambiental)
+!\[EcoTrack](https://placehold.co/800x400/2e7d32/ffffff?text=EcoTrack)
 
 
 
@@ -65,4 +65,6 @@ Puedes encontrar más información en \[GitHub](https://github.com).
 
 
 Este proyecto busca promover un estilo de vida \*\*más sostenible\*\*.
+
+
 
