@@ -1,6 +1,6 @@
 
 
-\# EcoTrack - Sistema de Gestión Ambiental
+# EcoTrack - Sistema de Gestión Ambiental
 
 
 
@@ -10,61 +10,61 @@ Su objetivo es fomentar el reciclaje, reducir los residuos y promover prácticas
 
 
 
-!\[EcoTrack](https://placehold.co/800x400/2e7d32/ffffff?text=EcoTrack)
+![EcoTrack](https://placehold.co/800x400/2e7d32/ffffff?text=EcoTrack)
 
 
 
-\## Instalación
+## Instalación
 
 
 
-1\. Clonar el repositorio desde GitHub.
+1. Clonar el repositorio desde GitHub.
 
-2\. Instalar las dependencias necesarias.
+2. Instalar las dependencias necesarias.
 
-3\. Configurar el entorno de desarrollo.
+3. Configurar el entorno de desarrollo.
 
-4\. Ejecutar la aplicación.
-
-
-
-\## Tecnologías utilizadas
+4. Ejecutar la aplicación.
 
 
 
-\- Python
-
-\- HTML
-
-\- CSS
-
-\- Git
-
-\- GitHub
+## Tecnologías utilizadas
 
 
 
-\## Características principales
+- Python
+
+- HTML
+
+- CSS
+
+- Git
+
+- GitHub
 
 
 
-\- Registro de actividades ambientales.
-
-\- Seguimiento de hábitos de reciclaje.
-
-\- Monitoreo de acciones sostenibles.
+## Características principales
 
 
 
-\## Información adicional
+- Registro de actividades ambientales.
+
+- Seguimiento de hábitos de reciclaje.
+
+- Monitoreo de acciones sostenibles.
 
 
 
-Puedes encontrar más información en \[GitHub](https://github.com).
+## Información adicional
 
 
 
-Este proyecto busca promover un estilo de vida \*\*más sostenible\*\*.
+Puedes encontrar más información en [GitHub](https://github.com).
+
+
+
+Este proyecto busca promover un estilo de vida **más sostenible**.
 
 
 
